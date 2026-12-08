@@ -6,6 +6,9 @@ Mark Calleja also works as MrC and describes his practice as that of a “rogue 
 
 ## Original articles
 
+- [Which part of your work do you want to keep?](https://markcalleja.info/which-part-of-your-work.html) — Two colleagues preparing the same talk want different kinds of help from AI. A half-hour exercise for team leads helps them decide which steps to delegate and which to keep. [Markdown version](https://markcalleja.info/which-part-of-your-work.md).
+- [What changes when you find out how a game was made?](https://markcalleja.info/how-a-game-was-made.html) — If you enjoyed a game and then learnt it was made with AI, would you still recommend it? Making Lantern Bay has me wondering how players judge their experience and the person who made it. [Markdown version](https://markcalleja.info/how-a-game-was-made.md).
+- [The price of admission](https://markcalleja.info/the-price-of-admission.html) — I wanted to make a game. Writing the code was the price of admission. A boat’s searchlight in Lantern Bay helped me put my finger on which parts of making I want to keep. [Markdown version](https://markcalleja.info/the-price-of-admission.md).
 - [Scar Tissue: The Editorial Residue LLMs Leave Behind](https://markcalleja.info/scar-tissue.html): An essay about obsolete corrections, orphaned disclaimers and other residue left in long AI-assisted authoring projects. Includes practical audit and reconstruction prompts. [Markdown version](https://markcalleja.info/scar-tissue.md).
 - [Collaborating with LLMs: Level Up from Centaur to Cyborg](https://markcalleja.info/centaur-to-cyborg.html): A practical distinction between centaur and cyborg ways of working with large language models, with Critical Thinking Mode and Interview Mode prompts. [Markdown version](https://markcalleja.info/centaur-to-cyborg.md).
 

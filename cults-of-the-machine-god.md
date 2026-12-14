@@ -19,3 +19,11 @@ As a facilitator, that’s the handover I care about most. While the founders ho
 There’s one more decision hiding in the rules of my own game. I gave the founders the final vote. An outsider could spot an omission, work out who would bear the cost and write an excellent amendment. The founders could still turn it down. Having to explain themselves made that authority visible. It didn’t give anyone else a share of it.
 
 I’d finish by putting the sheet back on the table and asking people to point. Where did you define success? Put your finger on the line that protects the person for whom that definition fails. Now find the line that gives them the power to change it. If the last one is missing, we’ve finally got a rather good reason to pick up the pen.
+
+## Run it yourself
+
+Allow 75 minutes. Print one group pack per team, double-sided on A4, and use the run sheet to split it into three piles before anyone arrives. Keep the final pile back for the debrief.
+
+- [Workshop slides (PDF, 17 slides)](https://markcalleja.info/downloads/cults-of-the-machine-god/slides.pdf)
+- [Printable group handouts (PDF, 20 pages)](https://markcalleja.info/downloads/cults-of-the-machine-god/handouts.pdf)
+- [Facilitator run sheet (PDF, 3 pages)](https://markcalleja.info/downloads/cults-of-the-machine-god/facilitator.pdf)
